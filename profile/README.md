@@ -1,4 +1,4 @@
-<h1 align="center">🌴 EmberCube.net 🏝️</h1>
+<h1 align="center">🌴 EmberCube.de 🏝️</h1>
 <p align="center">
   <b>Dein neues Gaming- & Entwicklungsprojekt</b><br/>
   Powered by Web-, Ingame-Tech-Stack & Community
